@@ -904,6 +904,19 @@ Computers ran through the same years. People around him learned computers from R
 Sebelum AI, ada usaha keluarga dan usaha sendiri di Lhokseumawe: Puspa Travel, Best Studio, Best Studio Karaoke, Best Studio Cafe, dan Executive Cafe. Ada juga era Friendster, MySpace, MusicTag, dan AC Forum. Patreon dan Payoneer tercatat dari email lama RichKeyRick dan Ricky Husny. Gmail adalah email kerja sekarang, Yahoo Mail masuk arsip lama. Nama nama lama ini dicantumkan sebagai sejarah, bukan klaim akun aktif.
 
 
+## Support RichKeyRick
+
+Every open door helps the work continue. Choose the payment route you already use.
+
+- **GoPay:** +62 852-6011-3313
+- **OVO:** +62 852-6011-3313
+- **ShopeePay:** +62 852-6011-3313
+- **Saweria:** https://saweria.co/richkeyrick
+- **Ko-fi:** https://ko-fi.com/richkeyrick
+- **PayPal:** https://www.paypal.com/paypalme/richkeyrick
+
+Dukungan dari Indonesia bisa lewat GoPay, OVO, atau ShopeePay ke nomor yang sama, +62 852-6011-3313. Terima kasih sudah membantu karya RichKeyRick terus berjalan.
+
 ## 📝 **License & Legal**
 
 ### **Copyright Notice**
