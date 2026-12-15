@@ -887,11 +887,11 @@ Richkeyrick envisions **Era Cahaya**, a civilization where:
 
 ## Before AI: businesses, communities, and the long road here
 
-![Patreon account history](https://img.shields.io/badge/Patreon-account_history-7c3aed?style=flat-square) ![Payoneer account history](https://img.shields.io/badge/Payoneer-account_history-0f766e?style=flat-square) ![Gmail](https://img.shields.io/badge/Gmail-richkeyrick-334155?style=flat-square) ![Yahoo Mail history](https://img.shields.io/badge/Yahoo_Mail-archive-475569?style=flat-square) ![Friendster archive](https://img.shields.io/badge/Friendster-archive-64748b?style=flat-square) ![MySpace archive](https://img.shields.io/badge/MySpace-archive-64748b?style=flat-square) ![MusikTek archive](https://img.shields.io/badge/MusikTek-archive-64748b?style=flat-square) ![ACEH Forum archive](https://img.shields.io/badge/ACEH_Forum-archive-64748b?style=flat-square)
+![Gmail](https://img.shields.io/badge/Gmail-richkeyrick-334155?style=flat-square) ![Yahoo Mail history](https://img.shields.io/badge/Yahoo_Mail-archive-475569?style=flat-square) ![Friendster archive](https://img.shields.io/badge/Friendster-archive-64748b?style=flat-square) ![MySpace archive](https://img.shields.io/badge/MySpace-archive-64748b?style=flat-square) ![MusikTek archive](https://img.shields.io/badge/MusikTek-archive-64748b?style=flat-square) ![ACEH Forum archive](https://img.shields.io/badge/ACEH_Forum-archive-64748b?style=flat-square)
 
 The AI work did not start in a vacuum. Ricky stated this history on 13 December 2026, and it is recorded here as personal history, with archive labels where an old account or community has not been verified as active today.
 
-Email evidence in the RichKeyRick mailbox shows a Patreon account addressed to RichkeyRick in 2023 and a Payoneer account addressed to Ricky Husny, with account messages going back to 2022. Those records prove account history. They do not prove that a public creator page or payout route is active today, so no sponsor link is claimed from them here. Gmail is the working RichKeyRick mailbox. Yahoo Mail belongs to the older archive.
+Gmail is the working RichKeyRick mailbox. Yahoo Mail belongs to the older archive.
 
 The older internet is part of the trail too: Friendster, MySpace, MusikTek, and ACEH Forum. Those names are kept here so people from that era can still find the same person behind RichKeyRick.
 
@@ -901,7 +901,7 @@ Computers ran through the same years. People around him learned computers from R
 
 ### Sejarah singkat
 
-Sebelum AI, ada usaha keluarga dan usaha sendiri di Lhokseumawe: Puspa Travel, Best Studio, BEST Karaoke, Cafe, dan Executive Cafe. Ada juga era Friendster, MySpace, MusikTek, dan ACEH Forum. Patreon dan Payoneer tercatat dari email lama RichKeyRick dan Ricky Husny. Gmail adalah email kerja sekarang, Yahoo Mail masuk arsip lama. Nama nama lama ini dicantumkan sebagai sejarah, bukan klaim akun aktif.
+Sebelum AI, ada usaha keluarga dan usaha sendiri di Lhokseumawe: Puspa Travel, Best Studio, BEST Karaoke, Cafe, dan Executive Cafe. Ada juga era Friendster, MySpace, MusikTek, dan ACEH Forum. Gmail adalah email kerja sekarang, Yahoo Mail masuk arsip lama. Nama nama lama ini dicantumkan sebagai sejarah, bukan klaim akun aktif.
 
 
 ## Support RichKeyRick
